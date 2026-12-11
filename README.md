@@ -28,6 +28,3 @@ Giriş bilgileri: `admin` / `1234`
 | Yavuz Yiğit Hamamcı | Arayüz tasarımı, araç ve müşteri sayfaları, doğrulama |
 | Oğulcan Aydın | Kiralama, teslim alma, kiralama geçmişi |
 | Yusuf Emir Çimen | Araç durumu sayfası ve araç şeması |
-
-## Not
-Geliştirme sırasında yapay zekâ desteğinden yararlanılmıştır.
